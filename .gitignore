@@ -1,0 +1,29 @@
+# Binary
+/bin/
+*.exe
+*.exe~
+*.out
+bank-api
+
+# Environment & secrets
+.env
+*.env
+!.env.example
+
+# Go build cache
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+*.test
+coverage.out
+coverage.html
